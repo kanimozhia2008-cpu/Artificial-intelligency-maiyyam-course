@@ -1,0 +1,16 @@
+ai generalist:
+ Is a fulstack problem solver who:
+> has a deep understandingbof all the al model.
+> understanding which models to use where & how.
+> has the ability to build solutions to solve complex problems usinfg ai.
+prompting techniques:
+  >zero shot prompting(what is /random question) 
+  >few shot prompting(i want to write assay .mention the task and adding inputs)example(i want to write a letter containg 200 words)(2-4 inputs)
+  >chain of thought prompting(quize type of question.copie the question ans asking the answer)
+  >tree of thought prompting( related mathamatical part.4+3=8,9-1=8)
+  >diVeRSe prompting(ex i am goint to join the gym gine me best near by gym give me 10 km near the gym)(giving more input and geting more answer and suggestion)
+  >seft-Refine(writing letter to hod ishoult be proffestional)we are adding refinments to the letter.
+  >Tabular chain og thought(related to matamatical field.compare using tabular column.)ex (comparing expences)giving the value and comparing
+  >bias prompting(destion of buying a car giving suggestion using comparing all brands)
+  >Style prompting(ex i going to writing book with reference from other.)
+  >SimTom Prompting(if your mobail charge is draining to  fast so asking what happen for me so i purchased on date and asking what happening for my mobail)
