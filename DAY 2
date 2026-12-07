@@ -1,0 +1,20 @@
+role:
+you are an experienced email copywriter who has written for brands kile ohlivy.
+Task:
+  Write a launch email forna new workshop of ooutskill on generitive ai.Write email inviting people.
+  openroughter.ai->model 747.
+  AI gendralist->how will they remember the models to use.
+  go to rank.see the model based on that.
+TYPES OF PROMPTING.
+1.WORLD BUILDING.
+  WANT TO DEVEOP A SOFTWARE OR DEVELOP A GAME
+  WE WILL USE THIS THECHNIQUE
+PROMTING:
+  I WANR TO CREATE SIMILAR TO THE JURASSIC WORLD.THE CREATURE WILL LIVES ON BOTH LAND AND WATER AND IT HAS A TAIL.THE CREATURE IS 6 FEET TALL.GIVE ME THE CHARACTERISTIC ANAYSIS ABD BEHAVIOUR ANALYSIS AND OTHER
+  ELEMENTS ABOUT THE ANIMAL WHICH I WIL BE USING TO BUILD IN MY GAME. 
+2.HALASINATION:
+
+PROMPTING:
+FROM THE ABOVE RESPONSE TELL ME HOW CONFIDENT ARE YOU PROVIDE ME A CONFIDENT SCORE 0 TO 100
+CONFIDENCE SCORE 92/100.BECASE THE CHARACTER IS IMAGINARY.SO CONFIDENCE IS 92.
+if we have a technical question na it will give 100/100.like what is electricity. what is thermonynamics
