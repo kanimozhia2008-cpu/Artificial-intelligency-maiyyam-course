@@ -1,0 +1,20 @@
+META PROMPTING HOW DOES IT WORKS:
+1.Tokenize:
+break the text into small  tokens
+{expaling large lnguage models to me like i am five years old}
+2.Emberding:
+converting text into number
+3.Self attention:
+
+4.Predicitioin:
+predict the next word-word by word to construct the complete sentence
+5.Response generation:
+the model generates sentence by iterating prediction words,mmaintsing relavaent and coherance.
+META PROMPTING:
+IF YOU ARE TAKING MOVIE OR VEDIO.
+PROMT: 
+TO ACHIVE COMERTIAL ADVAERTISEMENT OR CONTENT.
+
+  
+  
+  
